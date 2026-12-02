@@ -1,0 +1,13 @@
+{
+  "schema":"detour-window/v1","date":"2027-05-22",
+  "nodes":[{"id":"square","wait":true},{"id":"gallery","wait":true},{"id":"ramp","wait":false},{"id":"lane","wait":true}],
+  "edges":[
+    {"id":"stairs","from":"square","to":"gallery","minutes":4,"access":"steps","shelter":"open","status":"verified","source":"mock-card-1","windows":[["09:00","18:00"]]},
+    {"id":"direct-gate","from":"square","to":"gallery","minutes":6,"access":"step-free","shelter":"covered","status":"verified","source":"mock-closure-note","windows":[["09:00","10:10"]]},
+    {"id":"to-ramp","from":"square","to":"ramp","minutes":7,"access":"step-free","shelter":"covered","status":"verified","source":"mock-card-2","windows":[["09:00","18:00"]]},
+    {"id":"ramp-passage","from":"ramp","to":"gallery","minutes":4,"access":"step-free","shelter":"covered","status":"verified","source":"mock-card-3","windows":[["10:15","18:00"]]},
+    {"id":"unconfirmed-shortcut","from":"square","to":"gallery","minutes":2,"access":"unknown","shelter":"unknown","status":"unknown","source":"mock-unverified","windows":[["09:00","18:00"]]},
+    {"id":"to-lane","from":"square","to":"lane","minutes":8,"access":"step-free","shelter":"open","status":"verified","source":"mock-card-4","windows":[["09:00","18:00"]]},
+    {"id":"lane-to-gallery","from":"lane","to":"gallery","minutes":6,"access":"step-free","shelter":"open","status":"verified","source":"mock-card-5","windows":[["09:00","18:00"]]}
+  ]
+}
